@@ -12,7 +12,7 @@ int main(int argc, char *argv[]) {
     // Cabeçalho do programa
     //======================
     printf("=========================================\n");
-    printf("%s v%s                  [Ctrl+C] Cancelar\n", NOME_PROG, VER_PROG);
+    printf("%s v%s\n", NOME_PROG, VER_PROG);
     printf("=========================================\n");
 
     if (argc != 2) {
